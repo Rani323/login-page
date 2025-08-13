@@ -1,0 +1,111 @@
+body{
+     font-family: "Roboto", sans-serif;
+     background: url("./apple-923955_1280.jpg"); 
+     background-size: cover;      
+     background-position: center; 
+     background-repeat: no-repeat     
+}
+.header{
+    position: relative;
+    width: 100%;
+    height: 80px;
+    z-index: 100;
+}
+.container{
+    max-width: 523px !important;
+}
+.nav-items{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.nav_blk{
+    height: 100%;
+    padding: 0 40px;
+}
+.nav-item{
+    padding: 20px;    
+}
+.nav-link{
+    color: #0d6efd !important;
+    font-size: 16px;
+    font-weight:400 ;
+    line-height: 16px;
+}
+.colo_white{
+    color: #FFFFFF !important;
+}
+.buton{
+    padding: 6.5px 12px;
+    border: 1px solid #159EEC;
+    background: #159EEC;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight:400 ;
+    line-height: 16px;
+    border-radius: 4px;
+}
+a{
+    text-decoration: none !important;
+}
+.text_decoration{
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 18px;
+}
+.home{
+    height: 100vh;
+    margin-top: 100px;
+}
+.login-form{
+    margin: 0 auto;
+    padding: 20px 15px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4),  0 -4px 8px rgba(255, 255, 255, 0.2);
+}
+.login_txt{
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 20px;
+        text-align: center;
+}
+.email_img{
+    position: absolute;
+    right: 12px;
+    top: 7px;
+}
+.pos-relative{
+    position: relative;
+}
+.mb_18{
+    margin-bottom: 18px;
+}
+.custom_form{
+        padding: 6px 34px 6px 15px !important;
+}
+.fs_16{
+    font-size: 16px;
+}
+.fw_med{
+    font-weight: 400;
+}
+.lh_16{
+    line-height: 16px;
+}
+.custom_chckbox{
+    width: 20px !important;
+    height: 16px !important;
+    margin-right: 6px;
+}
+.mb_30{
+    margin-bottom: 30px;
+}
+.login_btn{
+    background-color: violet;
+    padding:10px 12px;
+    border: 1px solid #FFFFFF;
+    border-radius: 6px;
+    width: 100%;
+}
